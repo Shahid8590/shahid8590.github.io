@@ -1,0 +1,486 @@
+
+---
+const skills = [
+  "Network Engineering",
+  "Routing & Switching",
+  "Network Security",
+  "Network Automation",
+  "Infrastructure",
+  "Troubleshooting",
+];
+
+const projects = [
+  {
+    title: "Network Lab",
+    description:
+      "Building networking labs exploring network technologies, configurations and troubleshooting.",
+    technologies: "Containerlab · GNS3 · EVE-ng · Cisco iOS · JunOS · cEOS · FortiOS",
+  },
+  {
+    title: "Automation Projects",
+    description:
+      "Personal projects exploring automation and scripting for network infrastructure.",
+    technologies: "Python · Git · Automation",
+  },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Professional portfolio and experience of Your Name, Network Engineer." />
+    <title>Shahid Zaman | Network Engineer</title>
+  </head>
+
+  <body>
+    <header class="site-header">
+      <nav class="navigation container">
+        <a class="logo" href="#home">Shahid Zaman</a>
+
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-content">
+          <p class="eyebrow">NETWORK ENGINEERING · IT INFRASTRUCTURE</p>
+
+          <h1>Building reliable and scalable network infrastructure.</h1>
+
+          <p class="hero-description">
+            Hello, my name is Shahid Zaman. I'm a professional network engineering 
+            interested in telecom infrastructure, modern networking
+            technologies and automation.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#experience">
+              View my experience
+            </a>
+            <a class="button button-outline" href="#contact">
+              Get in touch
+            </a>
+          </div>
+
+          <p class="location">Based in Munich, Germany. From London, United Kingdom</p>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container narrow">
+          <p class="eyebrow">01 / ABOUT</p>
+          <h2>About me</h2>
+
+          <p>
+            Experienced network engineer who has worked in both operations and deployment roles. 
+			Troubleshooting complex issues involving both enterprise and service provider networks. 
+			Strong experience at building modern data centers, and performing migrations of brownfield and greenfield sites. 
+			Worked on multivendor environments including Cisco, Juniper, Arista, HP, Versa and commodity white-box devices. 
+          </p>
+
+          <p>
+            You can also explain what type of opportunities you are
+            interested in and what you hope to contribute to an
+            organisation.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="experience">
+        <div class="container">
+          <p class="eyebrow">02 / CAREER</p>
+          <h2>Professional experience</h2>
+
+          <article class="experience-item">
+            <div>
+              <h3>Level 3 support engineer</h3>
+              <p class="company">Public Sector for Irish Government</p>
+            </div>
+            <p class="date">April 2024 – August 2026</p>
+
+            <p>
+              Escalation point for network issues effecting the nation network. Performing upgrades. Circuit migrations. Site migrations. 
+            </p>
+          </article>
+
+          <article class="experience-item">
+            <div>
+              <h3>Network Engineer</h3>
+              <p class="company">Financial Services</p>
+            </div>
+            <p class="date">October 2023 – March 2024</p>
+
+            <p>
+              Mission ciritical environment. Low latency and high availibility networking. 
+            </p>
+          </article>
+
+		  <article class="experience-item">
+            <div>
+              <h3>Network Engineer</h3>
+              <p class="company">Amazon Web Services</p>
+            </div>
+            <p class="date">August 2021 – December 2022</p>
+
+            <p>
+              Performing network migrations. 
+            </p>
+          </article>
+
+		  <article class="experience-item">
+            <div>
+              <h3>Network Engineer</h3>
+              <p class="company">Start-up ISP in London</p>
+            </div>
+            <p class="date">April 2021 – July 2021</p>
+
+            <p>
+              Performing network migrtaions. Designing network rack. Configuring routers, switches and firewalls. CPE and PE configurations. 
+            </p>
+          </article>
+
+		  <article class="experience-item">
+            <div>
+              <h3>Network Engineer</h3>
+              <p class="company">Amazon Web Services</p>
+            </div>
+            <p class="date">October 2019 – September 2020</p>
+
+            <p>
+              Working in the EMEA region - restoring network capacity. 
+            </p>
+          </article>
+
+
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container">
+          <p class="eyebrow">03 / EXPERTISE</p>
+          <h2>Technical skills</h2>
+
+          <p class="section-intro">
+            Technologies and areas of expertise.
+          </p>
+
+          <div class="skills-grid">
+            {skills.map((skill) => (
+              <div class="skill-card">{skill}</div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="projects">
+        <div class="container">
+          <p class="eyebrow">04 / PORTFOLIO</p>
+          <h2>Selected projects</h2>
+
+          <div class="projects-grid">
+            {projects.map((project) => (
+              <article class="project-card">
+                <h3>{project.title}</h3>
+                <p>{project.description}</p>
+                <p class="technologies">{project.technologies}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container narrow">
+          <p class="eyebrow">05 / CONTACT</p>
+          <h2>Let's connect.</h2>
+
+          <p>
+            Interested in discussing networking, infrastructure or
+            potential professional opportunities? Feel free to get
+            in touch.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:shahidz.munich@gmail.com">Email me</a>
+            <a href="https://www.linkedin.com/in/shahid-zaman/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://github.com/Shahid8590" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© {new Date().getFullYear()} Shahid Zaman. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  :global(*) {
+    box-sizing: border-box;
+  }
+
+  :global(html) {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+  }
+
+  :global(body) {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: #253449;
+    line-height: 1.7;
+  }
+
+  :global(a) {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .container {
+    width: min(1100px, 90%);
+    margin: 0 auto;
+  }
+
+  .narrow {
+    max-width: 760px;
+  }
+
+  .site-header {
+    background: #ffffff;
+    border-bottom: 1px solid #e8edf2;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  .navigation {
+    min-height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .logo {
+    color: #172b43;
+    font-weight: 800;
+    letter-spacing: 1px;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 25px;
+    font-size: 0.9rem;
+  }
+
+  .nav-links a:hover,
+  .contact-links a:hover {
+    color: #2875bd;
+  }
+
+  .hero {
+    background: #172b43;
+    color: white;
+    padding: 110px 0 100px;
+  }
+
+  .hero-content {
+    max-width: 850px;
+  }
+
+  .eyebrow {
+    color: #3986c8;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+  }
+
+  .hero .eyebrow {
+    color: #91c4ee;
+  }
+
+  h1 {
+    max-width: 800px;
+    font-size: clamp(2.5rem, 6vw, 4.4rem);
+    line-height: 1.13;
+    margin: 20px 0;
+  }
+
+  h2 {
+    color: #172b43;
+    font-size: clamp(1.9rem, 4vw, 2.5rem);
+    line-height: 1.2;
+    margin: 10px 0 25px;
+  }
+
+  h3 {
+    color: #172b43;
+    margin-bottom: 5px;
+  }
+
+  .hero-description {
+    max-width: 650px;
+    color: #d5e0eb;
+    font-size: 1.1rem;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 30px;
+  }
+
+  .button {
+    display: inline-block;
+    padding: 11px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+  }
+
+  .button-primary {
+    background: #3986c8;
+    color: white;
+  }
+
+  .button-primary:hover {
+    background: #286da8;
+  }
+
+  .button-outline {
+    border: 1px solid #a9bfd3;
+    color: white;
+  }
+
+  .location {
+    margin-top: 35px;
+    color: #a9bfd3;
+    font-size: 0.9rem;
+  }
+
+  .section {
+    padding: 85px 0;
+  }
+
+  .section-alt {
+    background: #f4f7fa;
+  }
+
+  .section-intro {
+    color: #64748b;
+    margin-bottom: 30px;
+  }
+
+  .experience-item {
+    padding: 25px 0;
+    border-bottom: 1px solid #dce4ec;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8px 20px;
+  }
+
+  .experience-item p {
+    margin-top: 5px;
+  }
+
+  .company,
+  .date {
+    color: #64748b;
+  }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+  }
+
+  .skill-card,
+  .project-card {
+    background: white;
+    padding: 22px;
+    border: 1px solid #e3e9ef;
+    border-radius: 7px;
+  }
+
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .project-card p {
+    color: #64748b;
+  }
+
+  .technologies {
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  .contact-section {
+    background: white;
+  }
+
+  .contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 25px;
+    font-weight: 600;
+    color: #2875bd;
+  }
+
+  .site-footer {
+    background: #172b43;
+    color: #d5e0eb;
+    padding: 20px 0;
+    font-size: 0.85rem;
+  }
+
+  @media (max-width: 700px) {
+    .navigation {
+      align-items: flex-start;
+      flex-direction: column;
+      padding: 15px 0;
+    }
+
+    .nav-links {
+      flex-wrap: wrap;
+      gap: 12px 18px;
+    }
+
+    .hero {
+      padding: 75px 0;
+    }
+
+    .skills-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .experience-item {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 400px) {
+    .skills-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
